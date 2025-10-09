@@ -1,0 +1,10 @@
+/campus-lost-found/
+│
+├── api/
+│   ├── config.php          # DB connection
+│   ├── auth.php            # Login / Register
+│   ├── items.php           # Add / List / Delete / Mark returned
+│   └── notifications.php   # Get / Clear notifications
+│
+├── database.sql            # SQL schema
+└── index.html              # Your existing frontend (point to /api endpoints)

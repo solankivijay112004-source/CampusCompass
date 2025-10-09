@@ -1,0 +1,16 @@
+<?php
+$host = 'localhost';
+$dbname = 'campus_lost_found';
+$username = 'root'; // Change for production
+$password = '';     // Change for production
+
+try {
+    $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8", $username, $password);
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+} catch (PDOException $e) {
+    http_response_code(500);
+    echo json_encode(['error' => 'Database connection failed']);
+    exit();
+}
+session_start();
+?>
